@@ -51,7 +51,7 @@ spec:
       - name: REDIS_SENTINEL_SERVICE_NAME
         value: mymaster
     infisicalSecret:
-      enabled: true
+      enabled: false
       secretName: heimdall-secrets
       projectSlug: identidade-carioca-mapping
       envSlug: stg

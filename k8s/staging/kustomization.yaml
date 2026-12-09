@@ -3,6 +3,7 @@ kind: Kustomization
 namespace: identidade-carioca-mapping
 resources:
   - helmrelease.yaml
+  - infisical-static-secret.yaml
   - migration-job.yaml
   - mapping-seed-job.yaml
   - mapping-projection-rebuild-job.yaml
